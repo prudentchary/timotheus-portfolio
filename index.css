@@ -1,0 +1,149 @@
+.colorGrey {
+  color: #6670854d;
+}
+.the-header {
+  border-radius: 20px;
+  padding: 12px 20px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.15); /* more transparent */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); /* deeper, softer shadow */
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.3); /* frosted glass edge */
+  position: fixed;
+  z-index: 1000;
+}
+
+.nav-image {
+  width: 20px; /* keeps icons small */
+  height: 20px; /* uniform size */
+  object-fit: contain;
+}
+
+#hiddenProject {
+  display: none;
+}
+
+li {
+  font-size: 20px;
+}
+.iconImg {
+  width: 30px;
+}
+
+@media (min-width: 768px) {
+  aside {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    z-index: 900;
+  }
+}
+
+main {
+  padding-top: 100px;
+}
+
+.memes {
+  max-width: 350px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-image {
+  max-width: 70%;
+  height: auto;
+}
+
+.heroe-username {
+  color: #131619;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.custom-bg {
+  background-color: black;
+}
+.heroe-username {
+  color: white;
+}
+.hero-title {
+  color: white;
+}
+.stat{
+color: blue;}
+
+@media (min-width: 768px) {
+  .custom-bg {
+  background-color: white;
+}
+.heroe-username {
+  color: black;
+}
+.hero-title {
+  color: black;
+}
+.stat{
+color: #6670854D;}
+}
+
+
+.proffessionTag {
+  font-size: 50px;
+  font-weight: 700;
+}
+.subProffession {
+  color: #6670854d;
+}
+.stats {
+  color: #6670854d;
+  /* font-size: 24px; */
+}
+.slideImage {
+  width: 100%;
+}
+.projectImage {
+  width: 100%;
+}
+.projectName {
+  font-size: 18px;
+  font-weight: 700;
+}
+.projectDescription p {
+  color: #6670854d;
+}
+.proffessionCert {
+  font-size: 30px;
+  font-weight: 700;
+}
+.liveProjectBtn {
+  border-radius: 20px;
+  background-color: #f1f6ff;
+  color: #0a378c;
+}
+.remoteXperience {
+  color: #6fc469;
+}
+.hybridXperience {
+  color: #eda833;
+}
+.toolsImg {
+  width: 10%;
+}
+textarea {
+  min-height: 200px;
+}
+.enableButton {
+  background-color: blue;
+}
+button.disabled {
+  background-color: grey !important;
+  color: white;
+  cursor: not-allowed;
+}
